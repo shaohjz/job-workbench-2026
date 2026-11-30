@@ -8139,8 +8139,7 @@ const DATA = {
       "questions": "是否仍招、是否接受35岁转行？实际采购范围和带教多久？宿舍及两餐是否免费、住宿条件如何？是否仅按8:00-12:00、13:30-17:30工作，休息日加班费怎么计算？",
       "applicationDate": "2026-11-30",
       "appliedAt": "2026-11-30T14:35:00+08:00",
-      "receipt": "应聘成功",
-      "receiptFile": "11-family/brother/reports/2026-11-30-岗位投递/74432379-申请回执.json"
+      "receipt": "应聘成功"
     },
     {
       "id": 53123107,
@@ -8179,8 +8178,7 @@ const DATA = {
       "questions": "是否接受35岁非应届转行并带教？需不需要体力搬运、轮班或加班？固定底薪、休息时间、食宿和工作地点分别如何？",
       "applicationDate": "2026-11-30",
       "appliedAt": "2026-11-30T14:35:00+08:00",
-      "receipt": "应聘成功",
-      "receiptFile": "11-family/brother/reports/2026-11-30-岗位投递/53123107-申请回执.json"
+      "receipt": "应聘成功"
     }
   ],
   "directions": [
